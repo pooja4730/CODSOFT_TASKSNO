@@ -17,8 +17,6 @@ This repository contains my projects completed as part of the CodSoft Data Analy
 | Task 1 | Data Cleaning & Preprocessing |
 | Task 2 | Exploratory Data Analysis | 
 | Task 3 | Data Visualization Dashboard | 
-| Task 4 | Customer Data Analysis | 
-| Task 5 | Web Data Extraction & Analysis | 
 
 ## Tools & Technologies
 
