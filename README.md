@@ -26,7 +26,7 @@ This repository contains my projects completed as part of the CodSoft Data Analy
 - NumPy
 - Matplotlib
 - Seaborn
-- BeautifulSoup
+- Power BI
 - GitHub
 
 ## Repository Structure
